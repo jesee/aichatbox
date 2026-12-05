@@ -1,0 +1,324 @@
+.ai-chatbox-overlay {
+    background-color: transparent;
+}
+
+.ai-chatbox-card {
+    background-color: #1e1f24;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    box-shadow: 0 14px 42px rgba(0, 0, 0, 0.55);
+    color: #f1f3f5;
+}
+
+.ai-chatbox-header {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    spacing: 6px;
+}
+
+.ai-chatbox-row-gap {
+    spacing: 6px;
+}
+
+.ai-chatbox-accent-icon {
+    color: #62a0ea;
+}
+
+.ai-chatbox-model-pill {
+    padding: 5px 10px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ai-chatbox-model-pill:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.ai-chatbox-model-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #e9ecef;
+    max-width: 220px;
+}
+
+.ai-chatbox-header-btn {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #e9ecef;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.ai-chatbox-header-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.ai-chatbox-icon-btn {
+    padding: 6px;
+    border-radius: 8px;
+    color: #ced4da;
+}
+
+.ai-chatbox-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.ai-chatbox-icon-btn:checked {
+    background-color: rgba(53, 132, 228, 0.35);
+    color: #ffffff;
+}
+
+.ai-chatbox-body {
+    padding: 0;
+}
+
+.ai-chatbox-scroll {
+    padding: 0;
+}
+
+.ai-chatbox-messages {
+    spacing: 10px;
+    padding: 12px 14px;
+}
+
+.ai-chatbox-empty {
+    padding: 48px 18px;
+    spacing: 8px;
+}
+
+.ai-chatbox-empty-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #dee2e6;
+}
+
+.ai-chatbox-empty-hint {
+    font-size: 11px;
+    color: #868e96;
+}
+
+.ai-chatbox-msg-row {
+    padding: 0 2px;
+}
+
+.ai-chatbox-bubble-user {
+    background-color: rgba(53, 132, 228, 0.28);
+    border: 1px solid rgba(98, 160, 234, 0.28);
+    border-radius: 12px;
+    padding: 9px 12px;
+}
+
+.ai-chatbox-bubble-ai {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 9px 12px;
+}
+
+.ai-chatbox-bubble-error {
+    background-color: rgba(224, 27, 36, 0.18);
+    border-color: rgba(224, 27, 36, 0.4);
+}
+
+.ai-chatbox-msg-text {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #f1f3f5;
+}
+
+.ai-chatbox-bubble-footer {
+    margin-top: 4px;
+}
+
+.ai-chatbox-mini-btn {
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11px;
+    color: #adb5bd;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.ai-chatbox-mini-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+.ai-chatbox-input-wrap {
+    padding: 10px 12px 12px 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: #1e1f24;
+    spacing: 8px;
+}
+
+.ai-chatbox-input {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 8px 11px;
+    font-size: 13px;
+    color: #ffffff;
+    min-height: 36px;
+    max-height: 110px;
+}
+
+.ai-chatbox-input StLabel {
+    color: #868e96;
+}
+
+.ai-chatbox-input:focus {
+    border-color: #3584e4;
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.ai-chatbox-send-btn {
+    background-color: #3584e4;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 9px 11px;
+}
+
+.ai-chatbox-send-btn:hover {
+    background-color: #4a95eb;
+}
+
+.ai-chatbox-send-stop {
+    background-color: #c01c28;
+}
+
+.ai-chatbox-send-stop:hover {
+    background-color: #e01b24;
+}
+
+/* Inline Settings View */
+
+.ai-chatbox-settings-box {
+    spacing: 8px;
+    padding: 12px 14px 16px 14px;
+}
+
+.ai-chatbox-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #9aa1a9;
+    margin-top: 4px;
+}
+
+.ai-chatbox-pill-row {
+    spacing: 6px;
+}
+
+.ai-chatbox-pill-btn {
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #dee2e6;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-chatbox-pill-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.ai-chatbox-pill-btn:checked {
+    background-color: rgba(53, 132, 228, 0.35);
+    border-color: #62a0ea;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.ai-chatbox-field-entry {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12px;
+    color: #ffffff;
+    min-width: 0;
+}
+
+.ai-chatbox-field-entry:focus {
+    border-color: #3584e4;
+}
+
+.ai-chatbox-field-btn {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+.ai-chatbox-field-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.ai-chatbox-field-btn:checked {
+    border-color: #62a0ea;
+    background-color: rgba(53, 132, 228, 0.25);
+}
+
+.ai-chatbox-primary-btn {
+    background-color: #3584e4;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ai-chatbox-primary-btn:hover {
+    background-color: #4a95eb;
+}
+
+.ai-chatbox-secondary-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #e9ecef;
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+.ai-chatbox-secondary-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.ai-chatbox-status-label {
+    font-size: 11px;
+    color: #adb5bd;
+}
+
+.ai-chatbox-models-box {
+    spacing: 2px;
+    background-color: rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 6px;
+}
+
+.ai-chatbox-model-item {
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #dee2e6;
+}
+
+.ai-chatbox-model-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.ai-chatbox-model-item:checked {
+    background-color: rgba(53, 132, 228, 0.35);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.ai-chatbox-settings-footer {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    spacing: 6px;
+}

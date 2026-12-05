@@ -1,0 +1,14 @@
+{
+  "uuid": "ai-chatbox@local.dev",
+  "name": "AI Chatbox",
+  "description": "Lightweight hotkey-triggered AI chatbox with multi-provider support, model fetching, custom endpoints, and inline settings.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.ai-chatbox",
+  "version": 1,
+  "version-name": "1.0.0"
+}

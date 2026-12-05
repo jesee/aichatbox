@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ai-chatbox" path="/org/gnome/shell/extensions/ai-chatbox/">
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;z']</default>
+      <summary>Shortcut to toggle AI Chatbox</summary>
+    </key>
+    <key name="show-indicator" type="b">
+      <default>true</default>
+      <summary>Show top panel indicator icon</summary>
+    </key>
+    <key name="provider-id" type="s">
+      <default>'openai'</default>
+      <summary>Active AI provider preset ID</summary>
+    </key>
+    <key name="api-protocol" type="s">
+      <default>'openai'</default>
+      <summary>API protocol (openai, anthropic, gemini)</summary>
+    </key>
+    <key name="api-base-url" type="s">
+      <default>'https://api.openai.com/v1'</default>
+      <summary>Active API base URL</summary>
+    </key>
+    <key name="api-key" type="s">
+      <default>''</default>
+      <summary>Active API key</summary>
+    </key>
+    <key name="model-id" type="s">
+      <default>'gpt-4o-mini'</default>
+      <summary>Active model ID</summary>
+    </key>
+    <key name="cached-models" type="as">
+      <default>[]</default>
+      <summary>Fetched model IDs for active provider</summary>
+    </key>
+    <key name="provider-configs" type="s">
+      <default>'{}'</default>
+      <summary>Per-provider saved configuration JSON</summary>
+    </key>
+    <key name="system-prompt" type="s">
+      <default>''</default>
+      <summary>Optional system prompt</summary>
+    </key>
+    <key name="popup-width" type="i">
+      <default>520</default>
+      <range min="360" max="1200"/>
+      <summary>Popup width in pixels</summary>
+    </key>
+    <key name="popup-height" type="i">
+      <default>600</default>
+      <range min="320" max="1000"/>
+      <summary>Popup height in pixels</summary>
+    </key>
+  </schema>
+</schemalist>
